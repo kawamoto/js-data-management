@@ -29,7 +29,8 @@ export default defineConfig([globalIgnores(["projects/**/*"]), {
         sourceType: "script",
 
         parserOptions: {
-            project: ["tsconfig.json"],
+            project: ["tsconfig.app.json", "tsconfig.spec.json"],
+            tsconfigRootDir: __dirname,
             createDefaultProgram: true,
         },
     },
