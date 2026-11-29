@@ -59,9 +59,6 @@ importers:
       tslib:
         specifier: ^2.0.0
         version: 2.9.1
-      zone.js:
-        specifier: ~0.15.0
-        version: 0.15.1
     devDependencies:
       '@angular-devkit/build-angular':
         specifier: ^22.3.0
@@ -10915,4 +10912,5 @@ snapshots:
 
   zod@4.6.7: {}
 
-  zone.js@0.15.1: {}
+  zone.js@0.15.1:
+    optional: true
